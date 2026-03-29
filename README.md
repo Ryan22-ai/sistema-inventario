@@ -44,10 +44,10 @@ Sistema de inventário desenvolvido em Java para rodar no terminal (console). O 
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/Ryan22-ai/sistema-inventario-java.git
+git clone https://github.com/Ryan22-ai/sistema-inventario.git
 
 # 2. Entre na pasta do projeto
-cd sistema-inventario-java
+cd sistema-inventario
 
 # 3. Compile o projeto
 javac -d bin src/*.java
